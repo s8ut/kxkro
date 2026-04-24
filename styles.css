@@ -851,7 +851,6 @@ main, nav, footer { position: relative; z-index: 1; }
 
 .logo-track {
     display: flex;
-    gap: 16px;
     width: max-content;
     animation: marquee 42s linear infinite;
 }
@@ -874,6 +873,7 @@ main, nav, footer { position: relative; z-index: 1; }
     width: 170px;
     height: 130px;
     padding: 14px;
+    margin-right: 16px;
     background: var(--paper);
     border: 1px solid var(--border);
     border-radius: var(--radius-md);
